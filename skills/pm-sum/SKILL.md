@@ -54,21 +54,28 @@ metadata: {"family":"pm","role":"summarize"}
 - 确认 {X}（出处：{}，原话未明确/为问句）
 ### 💬 背景（供参考，不入库）
 - {}
+### 📎 拟归档证据（确认入库时由 pm-update 执行拷贝）
+- 原：{用户上传/本地路径} → 拟：`_基线/…` 或 `{本层}/_证据/YYYY-MM-DD_简述.ext`
+- （无附件则写：口头/IM，无文件）
 ---
-请确认/修正。确认后用 /pm-update 或 /pm-sub-update 入库。
+请确认/修正。确认后用 /pm-update 或 /pm-sub-update 入库（入库时落证据，见 formats.md §8）。
 ```
 
 ## Phase 3：交接（不越界）
 
 用户确认后，**你不自己写 SSOT**——提示用户（或在同一会话继续）用 `pm-update`（本级）或 `pm-sub-update`（子级+回写父级）入库。提炼归提炼，入库归 update，职责分明。
 
+**证据**：sum 阶段只列「拟归档」清单；**真正拷贝到 `_基线/` / `_证据/` 在 update 确认写入时做**，避免未确认就堆文件。若同会话直接继续 update，须把拟归档清单交给 update 执行。
+
 ## 自检
 - [ ] 每条信息有可信标签（结论/行动/待确认/背景）。
 - [ ] 关键信息照抄原话，未润色；问句未升格成结论。
 - [ ] 每条标了来源（谁·哪次·日期）。
+- [ ] 预览含「拟归档证据」或明确「无文件」。
 - [ ] **没有直接写 project_status**——只输出预览待确认。
 
 ---
 ## 关系
-- 确认后入库 → `pm-update` / `pm-sub-update`。
+- 确认后入库 → `pm-update` / `pm-sub-update`（含证据归档 §8）。
 - ASR / provider 配置 → `references/asr-config.md`。
+- 格式契约 → `../pm-init/references/formats.md` §8。
