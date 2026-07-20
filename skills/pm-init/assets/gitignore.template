@@ -1,0 +1,31 @@
+# PM 只版本化"管理层"（md/小配置），不跟踪大二进制素材。
+# 素材是原始资料不是版本对象，纳入会让仓库膨胀到数 GB、diff 全是乱码。
+
+# 大二进制素材
+*.pdf
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.zip
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# pm 临时/缓存
+.pm/tmp/
+.pm/cache/
+
+# 若确有个别小文档需版本化，用 ! 例外，如：
+# !关键小配置.md
